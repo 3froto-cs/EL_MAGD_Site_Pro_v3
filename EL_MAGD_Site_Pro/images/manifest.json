@@ -1,0 +1,93 @@
+{
+  "categories": [
+    {
+      "id": "structures",
+      "title_ar": "هياكل ومنشآت معدنية",
+      "title_en": "Steel Structures & Hangars",
+      "folder": "work/structures",
+      "images": [
+        "structures-01-roof-install.jpg",
+        "structures-02-frame-erection.jpg",
+        "structures-03-roof-corner.jpg",
+        "structures-04-panel-lift.jpg"
+      ]
+    },
+    {
+      "id": "welding",
+      "title_ar": "لحام وتصنيع هياكل حديد",
+      "title_en": "Structural Welding & Fabrication",
+      "folder": "work/welding",
+      "images": [
+        "welding-01-beam-welding-day.jpg",
+        "welding-02-beams-night.jpg",
+        "welding-03-plate-welding-night.jpg",
+        "welding-04-sparks-night.jpg"
+      ]
+    },
+    {
+      "id": "tanks",
+      "title_ar": "خزانات وصوامع معدنية",
+      "title_en": "Tanks & Silos",
+      "folder": "work/tanks",
+      "images": [
+        "tanks-01-fuel-tank.jpg",
+        "tanks-02-silo-warehouse.jpg",
+        "tanks-03-silo-transport.jpg"
+      ]
+    },
+    {
+      "id": "cold-storage",
+      "title_ar": "غرف تبريد وتجميد",
+      "title_en": "Cold Storage Rooms",
+      "folder": "work/cold-storage",
+      "images": [
+        "cold-storage-01-install.jpg",
+        "cold-storage-02-finished-room.jpg"
+      ]
+    },
+    {
+      "id": "gates",
+      "title_ar": "بوابات حديد مشغول",
+      "title_en": "Decorative Iron Gates",
+      "folder": "work/gates",
+      "images": [
+        "gates-01-villa-gate.jpg"
+      ]
+    },
+    {
+      "id": "shutters",
+      "title_ar": "سحارات ورولوكاسات",
+      "title_en": "Roller Shutters",
+      "folder": "work/shutters",
+      "images": [
+        "shutters-01-install.jpg",
+        "shutters-02-closeup.jpg"
+      ]
+    },
+    {
+      "id": "posts",
+      "title_ar": "أعمدة ودعامات معدنية",
+      "title_en": "Metal Posts & Bollards",
+      "folder": "work/posts",
+      "images": [
+        "posts-01-batch-small.jpg",
+        "posts-02-batch-large.jpg"
+      ]
+    },
+    {
+      "id": "canopies",
+      "title_ar": "مظلات",
+      "title_en": "Canopies & Tent Structures",
+      "folder": "work/canopies",
+      "images": [
+        "canopies-01-tent-structure.jpg"
+      ]
+    }
+  ],
+  "about": {
+    "folder": "about",
+    "images": [
+      "about-01-team.jpg"
+    ]
+  }
+}
